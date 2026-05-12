@@ -1,0 +1,21 @@
+<div class="review">
+        <strong>Deyvid Molina:</strong> "10 pcs chicken combo arrived without fries, service was rough." ⭐⭐
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact & Location</h2>
+    <p><strong>Address:</strong> 5601 W Division St, Chicago, IL 60651</p>
+    <p><strong>Phone:</strong> (773) 261-0166</p>
+    <p><strong>Hours:</strong> Open · Closes 12 AM</p>
+    <iframe 
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2967.123456!2d-87.7045!3d41.8992!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880e2c2d1234567%3A0x123456789abcdef!2sRed+Snapper+Division!5e0!3m2!1sen!2sus!4v1621234567890!5m2!1sen!2sus" 
+      allowfullscreen="" loading="lazy"></iframe>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Red Snapper Division | All Rights Reserved</p>
+  </footer>
+</body>
+</html>
